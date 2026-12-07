@@ -1,20 +1,24 @@
 {
   "season": "VEX V5 Robotics Competition 2026-2027: Override",
-  "updatedAt": "2026-11-16T11:39:10.429Z",
+  "updatedAt": "2026-12-07T13:45:46.263Z",
   "teams": [
     {
       "number": "40217S",
-      "wins": 13,
-      "losses": 4,
+      "wins": 25,
+      "losses": 7,
       "ties": 1,
-      "events": 2,
-      "bestRank": 4,
+      "events": 4,
+      "bestRank": 2,
       "awards": [
         "Tournament Champions",
         "Judges Award",
-        "Innovate Award"
+        "Innovate Award",
+        "Robot Skills Champion",
+        "Innovate Award",
+        "Excellence Award",
+        "Robot Skills Champion"
       ],
-      "skills": 40
+      "skills": 176
     }
   ]
 }
